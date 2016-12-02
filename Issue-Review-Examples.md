@@ -26,3 +26,5 @@ So if we were to create this one again, I might suggest a sequence more like (id
 **Completion criteria**: New search code is deployed & ready
 
 Instead of 4 individual issues we could also have one issue with these entries as 4 checkboxes, but Craig made a fair point that there's something to be said for having more manageable "week-sized issues" instead of "several month issues" so we can close things more regularly. Another hope is that more tangible action items for these long-lived efforts will make prioritization easier, because we don't have to prioritize between e.g. 3 issues that each represent several weeks of effort and instead prioritize between 3 stepping stones of those issues that represent a day or two's worth.
+
+As a first step down this path, we're going to label some issues with the 'massive' label I just made to mark them for review and possible breakdown into new smaller tasks.
