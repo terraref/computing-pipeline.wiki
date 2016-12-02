@@ -30,3 +30,5 @@ Instead of 4 individual issues we could also have one issue with these entries a
 Of course, there is a point where the tasks get too small and you spend more time updating github than you do actually doing the tasks - we don't want that either :)
 
 As a first step down this path, we're going to label some issues with the 'massive' label I just made to mark them for review and possible breakdown into new smaller tasks.
+
+Rob also suggests looking into Projects in GitHub (I see CyberGIS has one, for example) as a way to manage long-running large tasks into smaller chunks.
