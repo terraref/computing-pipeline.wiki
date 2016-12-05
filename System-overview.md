@@ -1,6 +1,6 @@
 # System overview
 
-![System overview diagram](https://docs.google.com/drawings/d/e/2PACX-1vQlzDWJeFm-1WzwTgtMQTkzY99dSkjg9XXCG43ARtlhIp7VZrJ2mIf6McWxN2QmpkLiQ83XCTov-dkI/pub?w=2623&h=1429)
+![System overview diagram](https://docs.google.com/drawings/d/e/2PACX-1vQlzDWJeFm-1WzwTgtMQTkzY99dSkjg9XXCG43ARtlhIp7VZrJ2mIf6McWxN2QmpkLiQ83XCTov-dkI/pub?w=2557&h=1737)
 
 # Software components
 | Component | Description |
