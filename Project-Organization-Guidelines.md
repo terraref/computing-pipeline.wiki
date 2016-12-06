@@ -1,3 +1,4 @@
 - Forking/branching general workflow (review code!)
 - Define deliverables for issues as much as possible
 - Transfer external notes (e.g. Google Docs) to wiki or issues
+- Create issues from the weekly meeting notes
