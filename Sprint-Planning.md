@@ -2,11 +2,12 @@ Starting January 2018, we are moving to a new project management model. Core dev
 
 For the core development team, the process will include:
 * 2 week sprints
-* Daily or near-daily standup
+* Daily or near-daily standup (may be done via Slack)
 * Retrospective and commit meetings
 * Weekly planning meetings (backlog refinement/sprint planning)
 
-Sprint planning and commit notes will be maintained in this Github wiki.
+Sprint planning and commit notes will be maintained in Drive. 
+ncsa_internal Slack channel for additional communication
 
 The retrospective meeting answers the following questions:  what went well? what didn't go well? what should we keep doing? what should we stop doing? This includes for the tasks as well as the development process.  Optionally, we can demonstrate work completed during the previous sprint.
 
