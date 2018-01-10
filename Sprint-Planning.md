@@ -1,1 +1,9 @@
-This is for sprint planning.
+Starting January 2018, we are moving to a new project management model. Core development team tasks will be managed in ~2 week sprints.  External contributors will still work on monthly targets.
+
+For the core development team, the process will include:
+* 2 week sprints
+* Retrospective and commit meetings
+* Weekly planning meetings (backlog refinement/sprint planning)
+
+Sprint planning and commit notes will be maintained in this Github wiki.
+
