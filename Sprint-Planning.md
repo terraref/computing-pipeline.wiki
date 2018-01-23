@@ -2,7 +2,7 @@ Starting January 2018, we are moving to a new project management model. Core dev
 
 For the core development team, the process will include:
 * 2 week sprints
-* Daily or near-daily standup (may be done via Slack)
+* Daily or near-daily standup: 9AM in Craig's office (may be done via Slack)
 * Retrospective and commit meetings
 * Weekly planning meetings (backlog refinement/sprint planning)
 
