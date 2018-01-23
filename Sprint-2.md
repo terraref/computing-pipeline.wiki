@@ -1,3 +1,10 @@
+From prev. discussions
+
+* Centralized Logging - architecture discussion
+* Identifying datasets with ERRORS https://github.com/terraref/reference-data/issues/218
+* File lookup API?
+* Rails 5 upgrade
+* Finish processing datasets ... 
 
 Issues that came up in the prev. week as I was updating documentation
 
