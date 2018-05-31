@@ -8,7 +8,8 @@ We can reference individual tasks by hand:
 in Zenhub
 [#280](https://app.zenhub.com/workspace/o/terraref/computing-pipeline/issues/280)
 
-in GitHub - accessing current repo - computing pipeline
+in GitHub 
+accessing current repo - computing pipeline
 [#280](../issues/280)
 
 accessing documentation repo
