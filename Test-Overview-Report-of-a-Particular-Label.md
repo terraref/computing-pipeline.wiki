@@ -13,11 +13,11 @@ in Zenhub - full URL
 
 We can reference individual tasks by hand using Github relational links:
 
-accessing current repo - computing pipeline <[#280](../issues/280)>
+accessing current repo - computing pipeline `[#280](../issues/280)`
 [#280](../issues/280)
 
-accessing documentation repo - <[#127](../../documentation/issues/127)>
+accessing documentation repo - `[#127](../../documentation/issues/127)`
 [#127](../../documentation/issues/127)
 
-accessing bety repo - <[#500](../../bety/issues/500)>
+accessing bety repo - `[#500](../../bety/issues/500)`
 [#500](../../bety/issues/500)
