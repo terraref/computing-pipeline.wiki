@@ -9,7 +9,7 @@ in Zenhub
 [#280](https://app.zenhub.com/workspace/o/terraref/computing-pipeline/issues/280)
 
 in GitHub
-[#280](../terraref/computing-pipeline/issues/280)
+[#280](../issues/280)
 
 [#127](../documentation/issues/127)
 
