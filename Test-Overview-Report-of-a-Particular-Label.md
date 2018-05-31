@@ -5,7 +5,11 @@ URL Link to all tasks labeled:
 
 We can reference individual tasks by hand:
 
-[#280](../terraref/computing-pipeline/issues/280)
+in Zenhub
+[#280](https://app.zenhub.com/workspace/o/terraref/computing-pipeline/issues/280)
+
+in GitHub
+[#280](/o/terraref/computing-pipeline/issues/280)
 
 [#127](../documentation/issues/127)
 
