@@ -11,6 +11,6 @@ in Zenhub
 in GitHub
 [#280](../issues/280)
 
-[#127](../documentation/issues/127)
+[#127](../../documentation/issues/127)
 
 [#500](../bety/issues/500)
