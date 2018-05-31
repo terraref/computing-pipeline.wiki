@@ -1,7 +1,10 @@
 need to see if links or a query will work here
 
-URL Link to all tasks labeled: 
+URL Link to all tasks labeled: ZenHub
 [Discussion](https://app.zenhub.com/workspace/o/terraref/computing-pipeline/boards?labels=discussion&repos=6855801,41696258,42889668,67709184,69978684,40024565)
+
+URL Link to all tasks labeled: GitHub
+[Discussion](https://github.com/terraref/computing-pipeline/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+is%3Alabel+discussion)
 
 We can reference individual tasks by hand:
 
