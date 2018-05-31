@@ -5,6 +5,8 @@ URL Link to all tasks labeled:
 
 We can reference individual tasks by hand:
 
-[#280](../issues/280)
-[#127](../issues/127)
-[#500](../issues/500)
+[#280](../computing-pipeline/issues/280)
+
+[#127](../documentation/issues/127)
+
+[#500](../bety/issues/500)
