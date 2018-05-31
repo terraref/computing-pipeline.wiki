@@ -8,10 +8,10 @@ URL Link to all tasks labeled: GitHub
 
 We can reference individual tasks by hand:
 
-in Zenhub
+in Zenhub - full URL
 [#280](https://app.zenhub.com/workspace/o/terraref/computing-pipeline/issues/280)
 
-in GitHub 
+in GitHub - relational links
 accessing current repo - computing pipeline
 [#280](../issues/280)
 
