@@ -10,7 +10,7 @@ https://docs.google.com/document/d/1V4zL4W6JwFJQCYJ40d1mUpnlqLqXjoCA6_z7ozJxMUc/
 
 2018-06-11 - https://docs.google.com/document/d/1FcozaDEB9umPrKpBY38v4N-JV3ywN-eSi7grH3tSeZE/edit
 
-2018-06-18 - https://docs.google.com/document/d/1UP0_elVk4TV10LWMmdVTDs5t6RBFRH1oiUYR4cIUwNY/edit
+2018-06-18/25 - https://docs.google.com/document/d/1UP0_elVk4TV10LWMmdVTDs5t6RBFRH1oiUYR4cIUwNY/edit
 
 **Quick Links to Issues:**
 
