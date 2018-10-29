@@ -28,7 +28,7 @@
   /Level_1
     /canopy_height            MOVE (Level_2 /laser3d_canopy_height)
     /envlog_netcdf            
-    /fullfield
+    /fullfield                KEEP (consider moving rgb_canopycover CSVs into Level_2)
     /ir_geotiff
     /ir_meanTemp              MOVE (Level_2)
     /laser3d_heightmap        MOVE (Level_2)
@@ -40,7 +40,9 @@
     /scanner3DTop_mergedlas   DELETE (deprecated format from old extractor, replaced by /laser3d_mergedlas)
     /soil_removal             KEEP (SWIR and VNIR subdirectories)
     /texture_analysis         MOVE (Level_2 /rbg_texture_analysis)
-    /uav
+    /uav                      KEEP (rededge and sequoia subdirectories)
     /vnir_netcdf
-    /vnir_soil_masks          MOVE (Level_2) ???
+    /vnir_soil_masks          MOVE (Level_2 already has some)
+  /Level_2
+    /vnir_soil_masks
 ```
