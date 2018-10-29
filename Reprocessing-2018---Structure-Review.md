@@ -46,3 +46,4 @@
   /Level_2
     /vnir_soil_masks
 ```
+https://github.com/terraref/reference-data/issues/235
