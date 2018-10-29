@@ -47,3 +47,6 @@
     /vnir_soil_masks
 ```
 https://github.com/terraref/reference-data/issues/235
+
+Extractors in development & GitHub links:
+https://docs.google.com/spreadsheets/d/1VnjcP1OAxY274tEo7yVAQGmr0tuf8uMXreMhP36PBeQ/edit#gid=0
