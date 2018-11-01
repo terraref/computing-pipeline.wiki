@@ -26,25 +26,28 @@
     /stereoWest
     /weather
   /Level_1
-    /canopy_height            MOVE (Level_2 /laser3d_canopy_height)
+    /canopy_height            MOVE (Level_3 /laser3d_canopy_height)
     /envlog_netcdf            
-    /fullfield                KEEP (consider moving rgb_canopycover CSVs into Level_2)
+    /fullfield                MOVE (Level_2, move rgb_canopycover CSVs into Level_3 and split out FF types)
     /ir_geotiff
-    /ir_meanTemp              MOVE (Level_2)
+    /ir_meanTemp              MOVE (Level_3)
     /laser3d_heightmap        MOVE (Level_2)
     /laser3d_mergedlas
-    /ps2_fluorescence         DELETE (currently empty)
+    /ps2_fluorescence         UPDATE EXTRACTOR AND MOVE (Level_2)
     /ps2_png
     /rgb_geotiff
-    /scanner3DTop             KEEP (this is Level_1 PLY data directly from MAC)
-    /scanner3DTop_mergedlas   DELETE (deprecated format from old extractor, replaced by /laser3d_mergedlas)
-    /soil_removal             KEEP (SWIR and VNIR subdirectories)
-    /texture_analysis         MOVE (Level_2 /rbg_texture_analysis)
-    /uav                      KEEP (rededge and sequoia subdirectories)
-    /vnir_netcdf
-    /vnir_soil_masks          MOVE (Level_2 already has some)
+    /scanner3DTop             KEEP (this is Level_1 PLY data directly from MAC, change to laser3d_ply)
+    /scanner3DTop_mergedlas   DELETE (deprecated format from old extractor, replaced by /laser3d_las)
+    /soil_removal             MERGE (Level_2, merge with vnir/swir_soil_masks SWIR and VNIR subdirectories)
+    /texture_analysis         MOVE (Level_3 /rbg_textureanalysis, evaluate extractor but needs work still. 
+                                 filter out - https://github.com/terraref/reference-data/issues/172)
+    /UAV                      KEEP & CAPITALIZE (rededge and sequoia subdirectories)
+    /VNIR_netcdf
+    /SWIR_soil_masks          CREATE (Level_2)
+    /VNIR_soil_masks          MOVE (Level_2 already has some)
   /Level_2
-    /vnir_soil_masks
+    /VNIR_soil_masks
+    /rgb_soil_masks           Zongyang working on this.
 ```
 https://github.com/terraref/reference-data/issues/235
 
